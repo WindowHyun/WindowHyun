@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://windowhyun.github.io/WindowHyun/">
+  <a href="https://windowhyun.github.io/WindowHyun/career/qa-portfolio.html">
     <img src="https://img.shields.io/badge/Portfolio-포트폴리오_보러가기-8577f7?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:dusckd4948@naver.com">
@@ -49,8 +49,8 @@
 |---|---|---|---|
 | **SendMan** 🏆 | 시각·청각 장애인을 위한 STT·TTS·OCR AI 접근성 앱 | 팀장 · QA | [GitHub](https://github.com/WindowHyun/Sendman_AI/tree/YCH) |
 | **Roomy** | 자취생을 위한 커뮤니티 앱 | 백엔드 · QA | [GitHub](https://github.com/Roomy2024/Roomy-Backend/tree/main) |
-| **Amuze** 🏆 | 무용인을 위한 커뮤니티 앱 | 백엔드 · QA | [GitHub](https://github.com/WindowHyun/Amuze-Beta) |
-| **QA 자격증 공부 사이트** ⚡ | AI로 기획~배포까지 1인 풀사이클 개발 | 기획·디자인·개발·QA·배포 | [Live](https://istqb-flax.vercel.app/) · [GitHub](https://github.com/WindowHyun/ISTQB) |
+| **Amuze** 🏆 | 무용인을 위한 커뮤니티 앱 | 백엔드 · QA | – |
+| **QA 자격증 공부 사이트** ⚡ | AI로 기획~배포까지 1인 풀사이클 개발 | 기획·디자인·개발·QA·배포 | [GitHub](https://github.com/WindowHyun/ISTQB) |
 
 ### 🏢 기업참여 프로젝트
 
