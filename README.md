@@ -6,7 +6,10 @@
 
 <p align="center">
   <a href="https://windowhyun.github.io/WindowHyun/career/qa-portfolio.html">
-    <img src="https://img.shields.io/badge/Portfolio-포트폴리오_보러가기-8577f7?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-QA-8577f7?style=for-the-badge&logo=github&logoColor=white" alt="QA 포트폴리오" />
+  </a>
+  <a href="https://windowhyun.github.io/WindowHyun/career/planner-portfolio.html">
+    <img src="https://img.shields.io/badge/Portfolio-서비스_기획-8577f7?style=for-the-badge&logo=github&logoColor=white" alt="서비스 기획 포트폴리오" />
   </a>
   <a href="mailto:dusckd4948@naver.com">
     <img src="https://img.shields.io/badge/Email-dusckd4948@naver.com-1f2733?style=for-the-badge&logo=naver&logoColor=2DB400" alt="Email" />
