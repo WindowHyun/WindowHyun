@@ -1,11 +1,11 @@
 <h1 align="center">👋 안녕하세요, QA 엔지니어 연창현입니다</h1>
 
 <p align="center">
-  <em>버그를 찾는 사람이 아니라, <b>신뢰를 만드는 사람</b></em>
+  <em>통과한 테스트보다 <b>결함을 잡는 테스트</b>를 만듭니다</em>
 </p>
 
 <p align="center">
-  <a href="https://windowhyun.github.io/WindowHyun/">
+  <a href="https://windowhyun.github.io/WindowHyun/career/qa-portfolio.html">
     <img src="https://img.shields.io/badge/Portfolio-포트폴리오_보러가기-8577f7?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:dusckd4948@naver.com">
@@ -15,14 +15,14 @@
 
 ---
 
-IT와 생산성을 좋아하는 **QA 엔지니어**입니다.
-이커머스·게임·AI 도메인에서 테스트 설계부터 자동화까지 경험했고,
-최근에는 **Playwright·MCP 기반 테스트 자동화**로 테스트 정확도와 업무 효율을 끌어올리는 데 집중하고 있습니다.
+올리브영, 네이버 플러스 쇼핑, 로드 오브 히어로즈를 검증해 온 **이커머스·게임 QA**입니다.
+서비스가 의도한 대로 사용자에게 전달되는지, 그 기준을 세우는 것까지 QA의 일이라고 생각합니다.
+학교에서 백엔드를 개발한 경험이 있어 화면 뒤의 구조까지 함께 봅니다.
 
-- 🧪 명세 기반 시나리오 중심 **TC 설계** & 정밀 **리그레션 테스트**
-- 🤖 **Playwright · MCP** 자동화로 반복 검증 효율화
-- 🧩 **Claude Code 스킬 · MCP 서버** 직접 제작 — UI 테스트 자동화, 문서 역설계 등 QA·PM 생산성 도구화
-- 🤝 기획·개발·디자인 사이에서 이슈 우선순위를 정리하고 **병목을 없애는 QA**
+- **테스트 설계** — 명세에서 위험을 먼저 찾아 TC를 만들고, 영향도를 분석해 리그레션 범위를 정합니다.
+- **결함 분석** — 결함만 적지 않고, 원인을 짚는 로그 분석을 붙여 개발팀에 전달합니다.
+- **자동화** — Playwright로 UI와 API를 검증하고, 일부러 결함을 넣어 테스트가 잡아내는지 확인합니다.
+- **AI 활용** — 테스트 데이터를 AI로 만들어 작업 시간을 약 10% 줄였고, QA용 MCP 서버와 Claude Code 스킬을 직접 만듭니다.
 
 <br/>
 
@@ -49,8 +49,8 @@ IT와 생산성을 좋아하는 **QA 엔지니어**입니다.
 |---|---|---|---|
 | **SendMan** 🏆 | 시각·청각 장애인을 위한 STT·TTS·OCR AI 접근성 앱 | 팀장 · QA | [GitHub](https://github.com/WindowHyun/Sendman_AI/tree/YCH) |
 | **Roomy** | 자취생을 위한 커뮤니티 앱 | 백엔드 · QA | [GitHub](https://github.com/Roomy2024/Roomy-Backend/tree/main) |
-| **Amuze** 🏆 | 무용인을 위한 커뮤니티 앱 | 백엔드 · QA | [GitHub](https://github.com/WindowHyun/Amuze-Beta) |
-| **QA 자격증 공부 사이트** ⚡ | AI로 기획~배포까지 1인 풀사이클 개발 | 기획·디자인·개발·QA·배포 | [Live](https://istqb-flax.vercel.app/) · [GitHub](https://github.com/WindowHyun/ISTQB) |
+| **Amuze** 🏆 | 무용인을 위한 커뮤니티 앱 | 백엔드 · QA | – |
+| **QA 자격증 공부 사이트** ⚡ | AI로 기획~배포까지 1인 풀사이클 개발 | 기획·디자인·개발·QA·배포 | [GitHub](https://github.com/WindowHyun/ISTQB) |
 
 ### 🏢 기업참여 프로젝트
 
