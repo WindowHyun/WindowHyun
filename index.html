@@ -355,6 +355,11 @@
   .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
   .rv.in{opacity:1;transform:none}
 
+  .proj-grid>.proj:last-child:nth-child(odd){grid-column:1/-1}
+  .proj .proj-links{margin-top:auto}
+  .resume{font-family:var(--mono);font-size:.82rem;color:var(--muted);margin:-10px 0 24px;display:flex;flex-wrap:wrap;gap:6px 16px}
+  .resume a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+
   /* responsive */
   @media(max-width:860px){
     .hero{grid-template-columns:1fr;gap:34px}
@@ -415,12 +420,14 @@
         </h1>
         <p class="lead">IT와 생산성을 좋아하는 <b>QA 엔지니어</b>입니다. 단순히 버그를 찾는 것을 넘어, 누구나 안정적으로 서비스를 사용할 수 있도록 품질을 지킵니다. <b>이커머스·게임·AI</b> 도메인에서 테스트 설계부터 자동화까지 경험했습니다.</p>
         <div class="cta">
-          <a class="btn btn-primary" href="#projects">프로젝트 보기 ↓</a>
-          <a class="btn btn-ghost" href="https://github.com/WindowHyun" target="_blank" rel="noopener">GitHub →</a>
+          <a class="btn btn-primary" href="career/qa-portfolio.html">QA 포트폴리오 →</a>
+          <a class="btn btn-ghost" href="career/planner-portfolio.html">서비스 기획 포트폴리오 →</a>
+          <a class="btn btn-ghost" href="#projects">프로젝트 보기 ↓</a>
         </div>
+        <p class="resume">이력서 <a href="career/qa-resume.html">QA 엔지니어</a> <a href="career/planner-resume.html">서비스 기획자</a></p>
         <div class="stats">
           <span class="chip">QA 경력 <b>1년+</b></span>
-          <span class="chip">프로젝트 <b>10+</b></span>
+          <span class="chip">프로젝트 <b>15+</b></span>
           <span class="chip">자격증 <b>6</b></span>
           <span class="chip">수료증 <b>9</b></span>
         </div>
@@ -456,12 +463,12 @@
           <h3>테스트 / QA</h3>
           <div class="tags">
             <span class="tag key">Playwright</span><span class="tag key">MCP</span><span class="tag key">Appium</span><span class="tag key">TestRail</span><span class="tag key">JIRA</span>
-            <span class="tag">TC 설계</span><span class="tag">리그레션</span><span class="tag">블랙박스</span><span class="tag">화이트박스</span><span class="tag">API 테스트</span>
+            <span class="tag">TC 설계</span><span class="tag">리그레션</span><span class="tag">블랙박스</span><span class="tag">화이트박스</span><span class="tag">API 테스트</span><span class="tag">Vitest</span><span class="tag">GitHub Actions</span>
           </div>
         </div>
         <div class="skill-card rv">
           <h3>언어</h3>
-          <div class="tags"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">Java</span></div>
+          <div class="tags"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">Java</span></div>
         </div>
         <div class="skill-card rv">
           <h3>협업 / 도구</h3>
@@ -485,9 +492,10 @@
           <div class="client">
             <h4>올리브영 (Olive Young) 스토어 운영 QA</h4>
             <ul class="bul">
-              <li>상품통합 <b>TF 팀</b> 참여</li>
+              <li>상품통합 <b>TF 팀</b> 참여, 대규모 프로젝트(TC 약 21,000건 규모)와 스프린트 과제(약 11,000건 규모) 검증</li>
               <li>DB Query 데이터 통신 → <b>API 데이터 통신</b> 전환 건 검증</li>
               <li>Node.js 업데이트에 따른 <b>데이터 전수조사</b> 수행</li>
+              <li>QA 환경용 <b>GUI 자동구매 도구</b>를 개발해 일부 스쿼드에 배포</li>
             </ul>
           </div>
           <div class="client">
@@ -537,7 +545,137 @@
   <section id="projects">
     <div class="wrap">
       <div class="sec-head rv"><span class="sec-num">04</span><h2 class="sec-title">프로젝트</h2><span class="sec-line"></span></div>
-      <p class="proj-sub rv">팀 프로젝트</p>
+      <p class="proj-sub rv">QA · 자동화</p>
+      <div class="proj-grid">
+
+        <div class="proj proj-ai rv">
+          <div class="proj-top"><h3>QA 자동화 프레임워크</h3><span class="ai-badge">⚡ AI Built</span></div>
+          <p class="sub">UI·API 자동화 · 개인 프로젝트</p>
+          <p class="desc">공개 데모 쇼핑몰의 UI와 예약 서비스의 API를 Playwright로 검증합니다. <b>자동화 테스트 72개</b>(UI 33, API 39)로 실제 결함 10개를 기록했고, 일부러 넣은 결함 18건을 모두 검출했습니다. 단계마다 테스트 기획서를 먼저 승인한 뒤 코드를 작성했습니다.</p>
+          <div class="tags">
+            <span class="tag key">Playwright</span><span class="tag">TypeScript</span><span class="tag">GitHub Actions</span><span class="tag">API 테스트</span>
+          </div>
+          <div class="proj-links">
+            <a class="plink" href="https://github.com/WindowHyun/qa-automation-framework" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+          </div>
+        </div>
+
+        <div class="proj proj-ai rv">
+          <div class="proj-top"><h3>QA 자격증 공부 사이트</h3><span class="ai-badge">⚡ AI Built</span></div>
+          <p class="sub">AI 풀사이클 1인 개발 · 개인 프로젝트</p>
+          <p class="desc">ISTQB·CSTS 기출 626문항을 시험처럼 푸는 웹·Android 앱. <b>AI를 페어로 활용</b>해 기획부터 배포까지 전 과정을 혼자 설계·구현했습니다. 유닛 1,208개와 E2E 460개 테스트를 CI에서 돌리고, 문항과 정답은 원본 PDF와 전수 대조합니다.</p>
+          <div class="pipeline" aria-label="담당 역할: 기획, UI/UX, 개발, QA, 배포">
+            <span class="stage"><i>📋</i>PM·기획</span><span class="arr">→</span>
+            <span class="stage"><i>🎨</i>UI/UX</span><span class="arr">→</span>
+            <span class="stage"><i>💻</i>개발</span><span class="arr">→</span>
+            <span class="stage"><i>✅</i>QA</span><span class="arr">→</span>
+            <span class="stage"><i>🚀</i>배포</span>
+          </div>
+          <div class="tags">
+            <span class="tag key">AI Pair</span><span class="tag">Playwright</span><span class="tag">Vitest</span><span class="tag">Stryker</span><span class="tag">Android</span>
+          </div>
+          <a class="proj-addr" href="https://github.com/WindowHyun/ISTQB" target="_blank" rel="noopener">github.com/WindowHyun/ISTQB ↗</a>
+          <div class="proj-links">
+            <a class="plink" href="career/istqb-spec.html">상세 기획서 →</a>
+            <a class="plink" href="https://github.com/WindowHyun/ISTQB" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+          </div>
+        </div>
+
+        <div class="proj proj-ai rv">
+          <div class="proj-top"><h3>blackBoxTesting MCP</h3><span class="ai-badge">🔌 MCP</span></div>
+          <p class="sub">자연어 UI 테스트 MCP 서버 · 개인 프로젝트</p>
+          <p class="desc">AI 에이전트(Claude 등)가 <b>자연어로 웹 UI를 자동 테스트</b>하는 MCP 서버. 통과율·단계별 스크린샷·실패 원인·회귀·접근성 점검과 자격증명 마스킹을 담은 QA 리포트(HTML/MD/JSON)를 자동 생성합니다. 비개발자도 코드 없이 테스트할 수 있도록 설계했습니다.</p>
+          <div class="tags">
+            <span class="tag key">MCP</span><span class="tag">Python</span><span class="tag">AI Agent</span><span class="tag">A11y</span><span class="tag">QA Report</span>
+          </div>
+          <a class="proj-addr" href="https://github.com/WindowHyun/blackBoxTesting-MCP" target="_blank" rel="noopener">github.com/WindowHyun/blackBoxTesting-MCP ↗</a>
+          <div class="proj-links">
+            <a class="plink" href="https://github.com/WindowHyun/blackBoxTesting-MCP" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+          </div>
+        </div>
+
+        <div class="proj proj-ai rv">
+          <div class="proj-top"><h3>QA 리포트 스킬</h3><span class="ai-badge">⚡ AI Built</span></div>
+          <p class="sub">위험과 TC 도출 · 개인 프로젝트</p>
+          <p class="desc">변경된 코드를 읽고 회귀 범위, 위험 지점, 테스트 케이스를 리포트로 정리하는 Claude Code 스킬. 위험마다 코드 위치를 근거로 붙이며, 샘플에 심은 결함 14건을 모두 찾았습니다.</p>
+          <div class="tags">
+            <span class="tag key">Claude Code</span><span class="tag">Skill</span><span class="tag">위험 분석</span><span class="tag">TC 설계</span>
+          </div>
+          <div class="proj-links">
+            <a class="plink" href="https://github.com/WindowHyun/QA-skills" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+          </div>
+        </div>
+
+        <div class="proj rv">
+          <div class="proj-top"><h3>QA 실무노트</h3></div>
+          <p class="sub">블로그 · 주제, 구성, 운영</p>
+          <p class="desc">QA 용어를 기획자와 개발자의 말로 풀어 쓴 실무노트. 용어마다 가상 예시와 직군별 관점을 함께 적은 글 36편을 쓰고 하루 하나씩 공개합니다.</p>
+          <div class="tags">
+            <span class="tag key">QA</span><span class="tag">React</span><span class="tag">GitHub Actions</span>
+          </div>
+          <div class="proj-links">
+            <a class="plink" href="https://github.com/WindowHyun/qa-notes" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="proj-sub rv" style="margin-top:36px">서비스 기획</p>
+      <div class="proj-grid">
+
+        <div class="proj rv">
+          <div class="proj-top"><h3>올영킵</h3></div>
+          <p class="sub">1인 기획안 · 가상 기획</p>
+          <p class="desc">품절된 행사 상품과 매장에서 못 받은 증정분을 앱에 보관하고 입고되면 받는 기능. 화면 18개, 상태 전환, 요구사항 16개, 인수 조건 14개를 정의했습니다.</p>
+          <div class="tags">
+            <span class="tag key">기획</span><span class="tag">정책 설계</span><span class="tag">프로토타입</span>
+          </div>
+          <div class="proj-links">
+            <a class="plink" href="career/olyoungkeep-spec.html">상세 기획서 →</a>
+          </div>
+        </div>
+
+        <div class="proj rv">
+          <div class="proj-top"><h3>PhoneBridge</h3></div>
+          <p class="sub">1인 기획안 · Windows·Android</p>
+          <p class="desc">같은 Wi-Fi에서 PC와 갤럭시를 외부 서버 없이 잇는 프로그램. 접속 방향을 비교해 정하고, 요구사항 18개와 인수 조건 22개, 회사 PC 보안 정책을 정의했습니다.</p>
+          <div class="tags">
+            <span class="tag key">기획</span><span class="tag">요구사항</span><span class="tag">보안 정책</span>
+          </div>
+          <div class="proj-links">
+            <a class="plink" href="career/phonebridge-spec.html">상세 기획서 →</a>
+          </div>
+        </div>
+
+        <div class="proj rv">
+          <div class="proj-top"><h3>헬스·러닝 기록 앱</h3></div>
+          <p class="sub">1인 (기획, 화면 설계) · Android</p>
+          <p class="desc">웨이트와 러닝을 한 앱에 기록하고 운동 중 조작을 줄이는 앱. 기록을 잃을 수 있는 문제를 먼저 해결하는 기준으로 우선순위를 정했습니다.</p>
+          <div class="tags">
+            <span class="tag key">기획</span><span class="tag">우선순위</span><span class="tag">Kotlin</span>
+          </div>
+          <div class="proj-links">
+            <a class="plink" href="career/health-spec.html">상세 기획서 →</a>
+            <a class="plink" href="https://github.com/WindowHyun/Health" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+          </div>
+        </div>
+
+        <div class="proj rv">
+          <div class="proj-top"><h3>서울 맛집 지도</h3></div>
+          <p class="sub">1인 (기획, 정책, 운영) · PWA</p>
+          <p class="desc">팀이 함께 채우는 점심 지도. 익명 편집에서 생기는 문제를 정책으로 줄이고, 표가 적은 별점이 추천을 왜곡하지 않게 보정했습니다.</p>
+          <div class="tags">
+            <span class="tag key">기획</span><span class="tag">추천 정책</span><span class="tag">Firebase</span>
+          </div>
+          <div class="proj-links">
+            <a class="plink" href="career/matzip-spec.html">상세 기획서 →</a>
+            <a class="plink" href="https://github.com/WindowHyun/matzip" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="proj-sub rv" style="margin-top:36px">팀 프로젝트</p>
       <div class="proj-grid">
 
         <div class="proj rv">
@@ -549,6 +687,7 @@
           </div>
           <a class="proj-addr" href="https://github.com/WindowHyun/Sendman_AI/tree/YCH" target="_blank" rel="noopener">github.com/WindowHyun/Sendman_AI ↗</a>
           <div class="proj-links">
+            <a class="plink" href="career/sendman-spec.html">상세 기획서 →</a>
             <a class="plink" href="https://github.com/WindowHyun/Sendman_AI/tree/YCH" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
           </div>
         </div>
@@ -575,25 +714,6 @@
           </div>
         </div>
 
-        <div class="proj proj-ai rv">
-          <div class="proj-top"><h3>QA 자격증 공부 사이트</h3><span class="ai-badge">⚡ AI Built</span></div>
-          <p class="sub">AI 풀사이클 1인 개발 · 개인 프로젝트</p>
-          <p class="desc">ISTQB 등 QA 자격증 학습을 돕는 웹 서비스. <b>AI를 페어로 활용</b>해 기획부터 배포까지 전 과정을 혼자 설계·구현했습니다. QA의 시선으로 학습 흐름과 품질을 직접 챙긴 프로젝트입니다.</p>
-          <div class="pipeline" aria-label="담당 역할: 기획, UI/UX, 개발, QA, 배포">
-            <span class="stage"><i>📋</i>PM·기획</span><span class="arr">→</span>
-            <span class="stage"><i>🎨</i>UI/UX</span><span class="arr">→</span>
-            <span class="stage"><i>💻</i>개발</span><span class="arr">→</span>
-            <span class="stage"><i>✅</i>QA</span><span class="arr">→</span>
-            <span class="stage"><i>🚀</i>배포</span>
-          </div>
-          <div class="tags">
-            <span class="tag key">AI Pair</span><span class="tag">Web</span><span class="tag">Vercel</span><span class="tag">ISTQB</span>
-          </div>
-          <a class="proj-addr" href="https://github.com/WindowHyun/ISTQB" target="_blank" rel="noopener">github.com/WindowHyun/ISTQB ↗</a>
-          <div class="proj-links">
-            <a class="plink" href="https://github.com/WindowHyun/ISTQB" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
-          </div>
-        </div>
 
       </div>
 
@@ -624,21 +744,9 @@
 
       </div>
 
-      <p class="proj-sub rv" style="margin-top:36px">직접 만든 도구</p>
+      <p class="proj-sub rv" style="margin-top:36px">AI 도구</p>
       <div class="proj-grid">
 
-        <div class="proj proj-ai rv">
-          <div class="proj-top"><h3>blackBoxTesting MCP</h3><span class="ai-badge">🔌 MCP</span></div>
-          <p class="sub">자연어 UI 테스트 MCP 서버 · 개인 프로젝트</p>
-          <p class="desc">AI 에이전트(Claude 등)가 <b>자연어로 웹 UI를 자동 테스트</b>하는 MCP 서버. 통과율·단계별 스크린샷·실패 원인·회귀·접근성 점검과 자격증명 마스킹을 담은 QA 리포트(HTML/MD/JSON)를 자동 생성합니다. 비개발자도 코드 없이 테스트할 수 있도록 설계했습니다.</p>
-          <div class="tags">
-            <span class="tag key">MCP</span><span class="tag">Python</span><span class="tag">AI Agent</span><span class="tag">A11y</span><span class="tag">QA Report</span>
-          </div>
-          <a class="proj-addr" href="https://github.com/WindowHyun/blackBoxTesting-MCP" target="_blank" rel="noopener">github.com/WindowHyun/blackBoxTesting-MCP ↗</a>
-          <div class="proj-links">
-            <a class="plink" href="https://github.com/WindowHyun/blackBoxTesting-MCP" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
-          </div>
-        </div>
 
         <div class="proj proj-ai rv">
           <div class="proj-top"><h3>Reverse Spec &amp; PRD</h3><span class="ai-badge">⚡ AI Built</span></div>
@@ -649,6 +757,7 @@
           </div>
           <a class="proj-addr" href="https://github.com/WindowHyun/Reverse_Spec_and_PRD" target="_blank" rel="noopener">github.com/WindowHyun/Reverse_Spec_and_PRD ↗</a>
           <div class="proj-links">
+            <a class="plink" href="career/docs-tool-spec.html">상세 기획서 →</a>
             <a class="plink" href="https://github.com/WindowHyun/Reverse_Spec_and_PRD" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
           </div>
         </div>
@@ -669,13 +778,27 @@
         <div class="proj proj-ai rv">
           <div class="proj-top"><h3>PM Case Study Skill</h3><span class="ai-badge">⚡ AI Built</span></div>
           <p class="sub">PM 케이스 스터디 자동화 스킬 · 개인 프로젝트</p>
-          <p class="desc">프로젝트 아이디어를 <b>검증부터 데모데이 회고까지 6단계 방법론</b>으로 분석해 PM 케이스 스터디·포트폴리오 문서를 자동 생성하는 Claude Code 스킬. 가정은 명시하고 허구 데이터는 배제해 품질을 담보하며 HTML·PDF로 출력합니다.</p>
+          <p class="desc">프로젝트 메모나 저장소를 주면 빠진 정보를 묻고 <b>확인된 내용만으로</b> 케이스 스터디를 만드는 Claude Code 스킬. 가상 입력 5개 비교에서 지어낸 문장이 문서당 6.9개에서 0.3개로 줄었습니다(AI 채점). HTML·PDF로 출력합니다.</p>
           <div class="tags">
             <span class="tag key">Claude Code</span><span class="tag">Skill</span><span class="tag">PM</span><span class="tag">Case Study</span><span class="tag">Portfolio</span>
           </div>
           <a class="proj-addr" href="https://github.com/WindowHyun/pm-case-study.skill" target="_blank" rel="noopener">github.com/WindowHyun/pm-case-study.skill ↗</a>
           <div class="proj-links">
             <a class="plink" href="https://github.com/WindowHyun/pm-case-study.skill" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+          </div>
+        </div>
+
+
+        <div class="proj proj-ai rv">
+          <div class="proj-top"><h3>환불 상담·리뷰 분석 플러그인</h3><span class="ai-badge">⚡ AI Built</span></div>
+          <p class="sub">AI 해커톤 예선 과제 2건</p>
+          <p class="desc">상담원이 근거와 함께 환불액을 안내하고 확정할 수 없으면 넘기는 도구, 경쟁사 리뷰에서 차별점을 찾는 도구. 숫자는 코드가 계산하고 AI는 인용만 합니다.</p>
+          <div class="tags">
+            <span class="tag key">Codex 플러그인</span><span class="tag">MCP</span><span class="tag">Python</span>
+          </div>
+          <div class="proj-links">
+            <a class="plink" href="career/refund-spec.html">환불 기획서 →</a>
+            <a class="plink" href="career/review-spec.html">리뷰 기획서 →</a>
           </div>
         </div>
 
