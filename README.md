@@ -5,16 +5,16 @@
 </p>
 
 <p align="center">
-  <a href="https://windowhyun.github.io/WindowHyun/career/qa-portfolio.html">
+  <a href="https://freedobby-0321.github.io/Freedobby/career/qa-portfolio.html">
     <img src="https://img.shields.io/badge/Portfolio-QA-8577f7?style=for-the-badge&logo=github&logoColor=white" alt="QA 포트폴리오" />
   </a>
-  <a href="https://windowhyun.github.io/WindowHyun/career/planner-portfolio.html">
+  <a href="https://freedobby-0321.github.io/Freedobby/career/planner-portfolio.html">
     <img src="https://img.shields.io/badge/Portfolio-서비스_기획-8577f7?style=for-the-badge&logo=github&logoColor=white" alt="서비스 기획 포트폴리오" />
   </a>
-  <a href="https://windowhyun.github.io/WindowHyun/career/qa-resume.html">
+  <a href="https://freedobby-0321.github.io/Freedobby/career/qa-resume.html">
     <img src="https://img.shields.io/badge/Resume-QA-555a68?style=for-the-badge" alt="QA 이력서" />
   </a>
-  <a href="https://windowhyun.github.io/WindowHyun/career/planner-resume.html">
+  <a href="https://freedobby-0321.github.io/Freedobby/career/planner-resume.html">
     <img src="https://img.shields.io/badge/Resume-서비스_기획-555a68?style=for-the-badge" alt="서비스 기획 이력서" />
   </a>
   <a href="mailto:dusckd4948@naver.com">
@@ -58,26 +58,26 @@
 
 | 프로젝트 | 한 줄 소개 | 링크 |
 |---|---|---|
-| **QA 자동화 프레임워크** ⚡ | Playwright·TypeScript UI·API 자동화 72개, 실제 결함 10개 기록, 결함 주입 18건 모두 검출 | [GitHub](https://github.com/WindowHyun/qa-automation-framework) |
-| **ISTQB·CSTS 문제 풀이 앱** ⚡ | 626문항 CBT 앱. 유닛 1,208개·E2E 460개, 원본 PDF 전수 대조 (1인 기획~QA~배포) | [상세 기획서](https://windowhyun.github.io/WindowHyun/career/istqb-spec.html) · [GitHub](https://github.com/WindowHyun/ISTQB) |
-| **blackBoxTesting MCP** 🔌 | 자연어로 웹 UI를 자동 테스트하고 QA 리포트를 생성하는 MCP 서버 | [GitHub](https://github.com/WindowHyun/blackBoxTesting-MCP) |
-| **QA 리포트 스킬** ⚡ | 코드 변경에서 위험과 TC를 뽑는 Claude Code 스킬 | [GitHub](https://github.com/WindowHyun/QA-skills) |
-| **QA 실무노트** | QA 용어를 기획자·개발자 관점으로 풀어 쓴 블로그 36편 | [GitHub](https://github.com/WindowHyun/qa-notes) |
+| **QA 자동화 프레임워크** ⚡ | Playwright·TypeScript UI·API 자동화 72개, 실제 결함 10개 기록, 결함 주입 18건 모두 검출 | [GitHub](https://github.com/Freedobby-0321/qa-automation-framework) |
+| **ISTQB·CSTS 문제 풀이 앱** ⚡ | 626문항 CBT 앱. 유닛 1,208개·E2E 460개, 원본 PDF 전수 대조 (1인 기획~QA~배포) | [상세 기획서](https://freedobby-0321.github.io/Freedobby/career/istqb-spec.html) · [GitHub](https://github.com/Freedobby-0321/ISTQB) |
+| **blackBoxTesting MCP** 🔌 | 자연어로 웹 UI를 자동 테스트하고 QA 리포트를 생성하는 MCP 서버 | [GitHub](https://github.com/Freedobby-0321/blackBoxTesting-MCP) |
+| **QA 리포트 스킬** ⚡ | 코드 변경에서 위험과 TC를 뽑는 Claude Code 스킬 | [GitHub](https://github.com/Freedobby-0321/QA-skills) |
+| **QA 실무노트** | QA 용어를 기획자·개발자 관점으로 풀어 쓴 블로그 36편 | [GitHub](https://github.com/Freedobby-0321/qa-notes) |
 
 ### 🧭 서비스 기획
 
 | 프로젝트 | 한 줄 소개 | 링크 |
 |---|---|---|
-| **올영킵** | 품절 행사 상품과 못 받은 증정분을 앱에 보관하는 기능 (가상 기획안) | [상세 기획서](https://windowhyun.github.io/WindowHyun/career/olyoungkeep-spec.html) |
-| **PhoneBridge** | 외부 서버 없이 PC와 갤럭시를 잇는 프로그램 | [상세 기획서](https://windowhyun.github.io/WindowHyun/career/phonebridge-spec.html) |
-| **헬스·러닝 기록 앱** | 운동 중 조작을 줄이는 Android 앱 | [상세 기획서](https://windowhyun.github.io/WindowHyun/career/health-spec.html) · [GitHub](https://github.com/WindowHyun/Health) |
-| **서울 맛집 지도** | 팀이 함께 채우는 점심 지도 | [상세 기획서](https://windowhyun.github.io/WindowHyun/career/matzip-spec.html) · [GitHub](https://github.com/WindowHyun/matzip) |
+| **올영킵** | 품절 행사 상품과 못 받은 증정분을 앱에 보관하는 기능 (가상 기획안) | [상세 기획서](https://freedobby-0321.github.io/Freedobby/career/olyoungkeep-spec.html) |
+| **PhoneBridge** | 외부 서버 없이 PC와 갤럭시를 잇는 프로그램 | [상세 기획서](https://freedobby-0321.github.io/Freedobby/career/phonebridge-spec.html) |
+| **헬스·러닝 기록 앱** | 운동 중 조작을 줄이는 Android 앱 | [상세 기획서](https://freedobby-0321.github.io/Freedobby/career/health-spec.html) · [GitHub](https://github.com/Freedobby-0321/Health) |
+| **서울 맛집 지도** | 팀이 함께 채우는 점심 지도 | [상세 기획서](https://freedobby-0321.github.io/Freedobby/career/matzip-spec.html) · [GitHub](https://github.com/Freedobby-0321/matzip) |
 
 ### 👥 팀 프로젝트
 
 | 프로젝트 | 한 줄 소개 | 역할 | 링크 |
 |---|---|---|---|
-| **SendMan** 🏆 | 시각·청각 장애인을 위한 STT·TTS·OCR AI 접근성 앱 | 팀장 · QA | [상세 기획서](https://windowhyun.github.io/WindowHyun/career/sendman-spec.html) · [GitHub](https://github.com/WindowHyun/Sendman_AI/tree/YCH) |
+| **SendMan** 🏆 | 시각·청각 장애인을 위한 STT·TTS·OCR AI 접근성 앱 | 팀장 · QA | [상세 기획서](https://freedobby-0321.github.io/Freedobby/career/sendman-spec.html) · [GitHub](https://github.com/Freedobby-0321/Sendman_AI/tree/YCH) |
 | **Roomy** | 자취생을 위한 커뮤니티 앱 | 백엔드 · QA | [GitHub](https://github.com/Roomy2024/Roomy-Backend/tree/main) |
 | **Amuze** 🏆 | 무용인을 위한 커뮤니티 앱 | 백엔드 · QA | – |
 
@@ -86,19 +86,19 @@
 | 프로젝트 | 한 줄 소개 | 역할 | 링크 |
 |---|---|---|---|
 | **미래내일 일경험 – 기획** | 개인 간 선물 모금으로 원하는 선물 구매를 돕는 사이트 기획 및 아이디어 구축 | 팀원 · 기획 | – |
-| **미래내일 일경험 – 기획·개발** 🏆 | 시각·청각 장애인을 위한 STT·TTS·OCR 접근성 앱(SendMan) 기획·개발 | 팀장 · 기획·개발 | [GitHub](https://github.com/WindowHyun/Sendman_AI/tree/YCH) |
+| **미래내일 일경험 – 기획·개발** 🏆 | 시각·청각 장애인을 위한 STT·TTS·OCR 접근성 앱(SendMan) 기획·개발 | 팀장 · 기획·개발 | [GitHub](https://github.com/Freedobby-0321/Sendman_AI/tree/YCH) |
 
 ### 🤖 AI 도구 · Claude Code 스킬
 
 | 프로젝트 | 한 줄 소개 | 링크 |
 |---|---|---|
-| **Reverse Spec & PRD** ⚡ | 프론트엔드 코드를 정적 분석해 SPEC·PRD 문서를 역설계 | [상세 기획서](https://windowhyun.github.io/WindowHyun/career/docs-tool-spec.html) · [GitHub](https://github.com/WindowHyun/Reverse_Spec_and_PRD) |
-| **Reverse Backend Skill** ⚡ | 백엔드 코드에서 API 문서·보안 정책 리포트를 역설계 | [GitHub](https://github.com/WindowHyun/reverse-backend-skill) |
-| **PM Case Study Skill** ⚡ | 빠진 정보를 묻고 확인된 내용만으로 케이스 스터디를 작성 | [GitHub](https://github.com/WindowHyun/pm-case-study.skill) |
-| **환불 상담 플러그인** (해커톤 예선) | 근거 없는 금액을 안내하지 않는 상담 보조 도구 | [상세 기획서](https://windowhyun.github.io/WindowHyun/career/refund-spec.html) |
-| **리뷰 분석 플러그인** (해커톤 예선) | 경쟁사 리뷰의 반복된 불만에서 차별점 찾기 | [상세 기획서](https://windowhyun.github.io/WindowHyun/career/review-spec.html) |
+| **Reverse Spec & PRD** ⚡ | 프론트엔드 코드를 정적 분석해 SPEC·PRD 문서를 역설계 | [상세 기획서](https://freedobby-0321.github.io/Freedobby/career/docs-tool-spec.html) · [GitHub](https://github.com/Freedobby-0321/Reverse_Spec_and_PRD) |
+| **Reverse Backend Skill** ⚡ | 백엔드 코드에서 API 문서·보안 정책 리포트를 역설계 | [GitHub](https://github.com/Freedobby-0321/reverse-backend-skill) |
+| **PM Case Study Skill** ⚡ | 빠진 정보를 묻고 확인된 내용만으로 케이스 스터디를 작성 | [GitHub](https://github.com/Freedobby-0321/pm-case-study.skill) |
+| **환불 상담 플러그인** (해커톤 예선) | 근거 없는 금액을 안내하지 않는 상담 보조 도구 | [상세 기획서](https://freedobby-0321.github.io/Freedobby/career/refund-spec.html) |
+| **리뷰 분석 플러그인** (해커톤 예선) | 경쟁사 리뷰의 반복된 불만에서 차별점 찾기 | [상세 기획서](https://freedobby-0321.github.io/Freedobby/career/review-spec.html) |
 
-> 더 자세한 내용은 👉 **[포트폴리오 사이트](https://windowhyun.github.io/WindowHyun/)** 에서 확인하실 수 있어요.
+> 더 자세한 내용은 👉 **[포트폴리오 사이트](https://freedobby-0321.github.io/Freedobby/)** 에서 확인하실 수 있어요.
 
 <br/>
 
@@ -112,8 +112,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=WindowHyun&show_icons=true&hide_border=true&theme=github_dark&icon_color=8577f7&title_color=8577f7" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WindowHyun&layout=compact&hide_border=true&theme=github_dark&title_color=8577f7" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Freedobby-0321&show_icons=true&hide_border=true&theme=github_dark&icon_color=8577f7&title_color=8577f7" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Freedobby-0321&layout=compact&hide_border=true&theme=github_dark&title_color=8577f7" alt="Top Languages" />
 </p>
 
 <br/>
@@ -121,4 +121,4 @@
 ## 📫 Contact
 
 - 📧 **Email** — dusckd4948@naver.com
-- 🌐 **Portfolio** — https://windowhyun.github.io/WindowHyun/
+- 🌐 **Portfolio** — https://freedobby-0321.github.io/Freedobby/
