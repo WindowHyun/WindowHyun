@@ -11,12 +11,6 @@
   <a href="https://freedobby-0321.github.io/Freedobby/career/planner-portfolio.html">
     <img src="https://img.shields.io/badge/Portfolio-서비스_기획-8577f7?style=for-the-badge&logo=github&logoColor=white" alt="서비스 기획 포트폴리오" />
   </a>
-  <a href="https://freedobby-0321.github.io/Freedobby/career/qa-resume.html">
-    <img src="https://img.shields.io/badge/Resume-QA-555a68?style=for-the-badge" alt="QA 이력서" />
-  </a>
-  <a href="https://freedobby-0321.github.io/Freedobby/career/planner-resume.html">
-    <img src="https://img.shields.io/badge/Resume-서비스_기획-555a68?style=for-the-badge" alt="서비스 기획 이력서" />
-  </a>
   <a href="mailto:dusckd4948@naver.com">
     <img src="https://img.shields.io/badge/Email-dusckd4948@naver.com-1f2733?style=for-the-badge&logo=naver&logoColor=2DB400" alt="Email" />
   </a>
