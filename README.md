@@ -62,7 +62,7 @@
 | **ISTQB·CSTS 문제 풀이 앱** ⚡ | 626문항 CBT 앱. 유닛 1,208개·E2E 460개, 원본 PDF 전수 대조 (1인 기획~QA~배포) | [상세 기획서](https://freedobby-0321.github.io/Freedobby/career/istqb-spec.html) · [GitHub](https://github.com/Freedobby-0321/ISTQB) |
 | **blackBoxTesting MCP** 🔌 | 자연어로 웹 UI를 자동 테스트하고 QA 리포트를 생성하는 MCP 서버 | [GitHub](https://github.com/Freedobby-0321/blackBoxTesting-MCP) |
 | **QA 리포트 스킬** ⚡ | 코드 변경에서 위험과 TC를 뽑는 Claude Code 스킬 | [GitHub](https://github.com/Freedobby-0321/QA-skills) |
-| **QA 실무노트** | QA 용어를 기획자·개발자 관점으로 풀어 쓴 블로그 36편 | [GitHub](https://github.com/Freedobby-0321/qa-notes) |
+| **QA 실무노트** | QA 용어를 기획자·개발자 관점으로 풀어 쓴 블로그 50편 | [GitHub](https://github.com/Freedobby-0321/qa-notes) |
 
 ### 🧭 서비스 기획
 
