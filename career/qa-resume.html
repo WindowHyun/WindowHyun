@@ -59,6 +59,9 @@ h3{font-size:15px;line-height:1.45}
 @media(max-width:640px){.sheet{margin:0;padding:24px 20px}.row{grid-template-columns:1fr;gap:3px}.cols{grid-template-columns:1fr}.top{grid-template-columns:1fr 78px;gap:14px}.top img{width:78px;height:101px}h1 small{display:block;margin:2px 0 0}.contact{grid-column:1/-1}}
 @page{size:A4;margin:13mm 15mm}
 @media print{body{background:#fff;font-size:12.6px;line-height:1.52}.sheet{width:auto;margin:0;padding:0}a{color:inherit}section{margin-top:15px}.row{padding:7px 0}}
+.sl{font-size:12.5px;font-weight:600;margin-left:8px;white-space:nowrap}
+.kv.sk{justify-content:flex-start}.kv.sk b{flex:0 0 33mm}.kv.sk span:last-child{white-space:normal;color:var(--ink)}
+@media screen and (max-width:640px){.kv.sk b{flex-basis:5em}}
 </style>
 </head>
 <body>
@@ -72,17 +75,17 @@ h3{font-size:15px;line-height:1.45}
 <div class="row"><div class="when">2025.07 ~ 2026.05</div><div><h3>에이치알서비스즈(주) · QA/TE</h3><p class="note">테스티파이(Testify) 파견</p><div class="proj"><h4>네이버 플러스 쇼핑 Web/App<span>2026.01 ~ 2026.05</span></h4><ul class="b"><li>결제·탐색·전시 핵심 로직의 명세 기반 시나리오 TC 설계와 실행</li><li>스토어 AI 챗봇 데이터 정합성 검증</li><li>대규모 변경 시 영향도 분석을 거친 리그레션, JIRA·TestRail 결함 관리</li><li>로그 분석을 담은 기술 이슈 리포트로 개발팀 디버깅 지원</li></ul></div><div class="proj"><h4>로드 오브 히어로즈 (모바일 RPG) 라이브<span>2025.07 ~ 2025.12</span></h4><ul class="b"><li>신규 캐릭터·던전 업데이트의 요구사항 분석, TC 설계와 실행</li><li>엣지 케이스를 먼저 도출해 시스템 로직과 밸런스 검증</li><li>이슈 우선순위를 정하고 기획·개발 부서와 조율</li></ul></div><div class="proj"><h4>헤븐 헬즈<span></span></h4><ul class="b"><li>안드로이드 호환성 TC 수행, CBT 기능 테스트 지원</li></ul></div><div class="proj"><h4>AI 활용 업무 개선<span></span></h4><ul class="b"><li>AI로 테스트 데이터를 자동 생성해 <b>준비·작업 시간 약 10% 단축</b></li><li>기획서를 AI에 참고시켜 설계 단계에서 경계값과 예외 케이스 도출</li></ul></div></div></div>
 </section>
 <section><h2>자동화 프로젝트</h2>
-<div class="row keep"><div class="when">2026.12</div><div><h3><a href="https://github.com/Freedobby-0321/qa-automation-framework">QA 자동화 프레임워크</a></h3><ul class="b"><li>Playwright·TypeScript로 공개 데모 UI와 API를 검증, 자동화 테스트 72개 (UI 33, API 39)</li><li>실제 결함 10개를 재현 절차와 함께 기록, 결함 주입 18건 모두 검출</li><li>GitHub Actions로 PR 스모크와 매일 전체 회귀 실행</li></ul></div></div>
-<div class="row keep"><div class="when">2026.05 ~ 2026.12</div><div><h3><a href="https://github.com/Freedobby-0321/ISTQB">ISTQB·CSTS 문제 풀이 앱</a></h3><ul class="b"><li>유닛 테스트 1,208개와 E2E 460개를 CI에서 운영 (2026.12 기준)</li><li>626문항을 원본 PDF와 전수 대조하는 데이터 정합성 게이트 구축</li><li>핵심 로직 뮤테이션 스코어 94.3% (2026.08 실측)</li></ul></div></div>
-<div class="row keep"><div class="when">2026.06 ~ 2026.09</div><div><h3><a href="https://github.com/Freedobby-0321/blackBoxTesting-MCP">UI Blackbox Tester MCP</a></h3><ul class="b"><li>자연어로 웹 UI를 테스트하고 QA 리포트를 남기는 MCP 서버, PyPI 배포</li><li>결함을 심은 사이트로 탐지 범위와 한계를 측정해 공개</li></ul></div></div>
-<div class="row keep"><div class="when">2026</div><div><h3><a href="https://github.com/Freedobby-0321/QA-skills">QA 리포트 스킬</a> · <a href="https://github.com/Freedobby-0321/qa-notes">QA 실무노트</a></h3><ul class="b"><li>코드 변경에서 위험과 TC를 뽑는 Claude Code 스킬, 샘플에 심은 결함 14건 모두 발견. QA 용어를 풀어 쓴 블로그 50편 작성</li></ul></div></div>
+<div class="row keep"><div class="when">2026.12</div><div><h3>QA 자동화 프레임워크<a class="sl" href="https://github.com/Freedobby-0321/qa-automation-framework">GitHub</a></h3><ul class="b"><li>Playwright·TypeScript로 공개 데모 UI와 API를 검증, 자동화 테스트 72개 (UI 33, API 39)</li><li>실제 결함 10개를 재현 절차와 함께 기록, 결함 주입 18건 모두 검출</li><li>GitHub Actions로 PR 스모크와 매일 전체 회귀 실행</li></ul></div></div>
+<div class="row keep"><div class="when">2026.05 ~ 2026.12</div><div><h3>ISTQB·CSTS 문제 풀이 앱<a class="sl" href="https://github.com/Freedobby-0321/ISTQB">GitHub</a></h3><ul class="b"><li>유닛 테스트 1,208개와 E2E 460개를 CI에서 운영 (2026.12 기준)</li><li>626문항을 원본 PDF와 전수 대조하는 데이터 정합성 게이트 구축</li><li>핵심 로직 뮤테이션 스코어 94.3% (2026.08 실측)</li></ul></div></div>
+<div class="row keep"><div class="when">2026.06 ~ 2026.09</div><div><h3>UI Blackbox Tester MCP<a class="sl" href="https://github.com/Freedobby-0321/blackBoxTesting-MCP">GitHub</a></h3><ul class="b"><li>자연어로 웹 UI를 테스트하고 QA 리포트를 남기는 MCP 서버, PyPI 배포</li><li>결함을 심은 사이트로 탐지 범위와 한계를 측정해 공개</li></ul></div></div>
+<div class="row keep"><div class="when">2026</div><div><h3>QA 리포트 스킬 · QA 실무노트<a class="sl" href="https://github.com/Freedobby-0321/QA-skills">리포트 스킬 GitHub</a><a class="sl" href="https://github.com/Freedobby-0321/qa-notes">실무노트 GitHub</a></h3><ul class="b"><li>코드 변경에서 위험과 TC를 뽑는 Claude Code 스킬, 샘플에 심은 결함 14건 모두 발견. QA 용어를 풀어 쓴 블로그 50편 작성</li></ul></div></div>
 <div class="row keep"><div class="when">AI 해커톤</div><div><h3>환불 상담·리뷰 분석 플러그인 (예선 과제 2건)</h3><ul class="b"><li>숫자는 코드가 계산하고 AI는 인용만 하게 설계, 환불 플러그인은 12개 시나리오로 정상·예외·분쟁 상황 검증</li></ul></div></div>
 <div class="row keep"><div class="when">2024</div><div><h3>SendMan (팀장, QA) · Roomy (백엔드, QA)</h3><ul class="b"><li>음성·글자 인식 결과의 정확도 검증, 노이즈 등 엣지 케이스 식별</li><li>채팅 알림 누락, 이미지 업로드 실패 등 간헐적 결함의 재현 절차 도출</li></ul></div></div>
 </section>
 <section><h2>기술</h2>
-<div class="kv"><b>테스트</b><span style="white-space:normal;text-align:right">TC 설계, 리그레션, 블랙박스·화이트박스, API 테스트, 접근성(axe-core)</span></div>
-<div class="kv"><b>자동화</b><span style="white-space:normal;text-align:right">Playwright, Appium, Vitest, GitHub Actions, MCP</span></div>
-<div class="kv"><b>언어·도구</b><span style="white-space:normal;text-align:right">Python, JavaScript, TypeScript, Java, JIRA, TestRail, Postman, Swagger, Git, Slack, Notion</span></div>
+<div class="kv sk"><b>테스트</b><span>TC 설계, 리그레션, 블랙박스·화이트박스, API 테스트, 접근성(axe-core)</span></div>
+<div class="kv sk"><b>자동화</b><span>Playwright, Appium, Vitest, GitHub Actions, MCP</span></div>
+<div class="kv sk"><b>언어·도구</b><span>Python, JavaScript, TypeScript, Java, JIRA, TestRail, Postman, Swagger, Git, Slack, Notion</span></div>
 </section>
 <section><h2>학력</h2><div class="row keep"><div class="when">2020.03 ~ 2025.08</div><div><h3>학점은행제 컴퓨터공학과 졸업</h3></div></div></section>
 <section class="cols"><div><h2>교육 수료</h2><div class="kv"><span>Learning Playwright</span><span>2026.04</span></div><div class="kv"><span>Test Automation Foundations</span><span>2026.03</span></div><div class="kv"><span>Foundations of Software Testing &amp; Validation</span><span>2026.02</span></div><div class="kv"><span>SW 테스트 관리 (K-디지털)</span><span>2025.11</span></div><div class="kv"><span>모바일 테스트 자동화: Appium Studio</span><span>2025.08</span></div></div>
